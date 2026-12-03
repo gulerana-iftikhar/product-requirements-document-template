@@ -1,0 +1,49 @@
+
+# Acceptance Criteria
+
+## 1. Introduction
+Acceptance criteria define the conditions that a feature must meet to be considered complete and accepted.
+
+## 2. Acceptance Criteria Format
+
+Given [a specific situation],
+When [an action is performed],
+Then [the expected result occurs].
+
+## 3. Examples
+
+### AC-01: User Registration
+
+- Given a new user is on the registration page,
+- When the user enters valid registration details,
+- Then the system should create a new account.
+
+### AC-02: User Login
+
+- Given a registered user is on the login page,
+- When the user enters valid credentials,
+- Then the system should grant access to the dashboard.
+
+### AC-03: Invalid Login
+
+- Given a user is on the login page,
+- When incorrect credentials are entered,
+- Then the system should display an appropriate error message.
+
+### AC-04: Dashboard Access
+
+- Given a user is successfully logged in,
+- When the user opens the dashboard,
+- Then the system should display the relevant account information.
+
+## 4. Acceptance Checklist
+
+- [ ] Requirements are clearly defined.
+- [ ] Expected outcomes are documented.
+- [ ] Positive scenarios are covered.
+- [ ] Negative scenarios are covered.
+- [ ] Requirements can be tested.
+- [ ] Stakeholder approval is obtained where required.
+
+## 5. Notes
+Acceptance criteria help Product Managers, developers, and QA engineers maintain a shared understanding of feature completion.
